@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hello 👋
+Name: Neilan Ghosh
+
+Hyderabad, India 
+
+My interests lie in Pure Mathematics, Cybersecurity (more specifically cryptology), Machine Learning and Electronics.  
+
 
 <!--
 **DocZeros/DocZeros** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
