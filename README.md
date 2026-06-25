@@ -3,7 +3,7 @@ Name: Neilan Ghosh
 
 Hyderabad, India 
 
-My interests lie in Pure Mathematics, Cybersecurity (more specifically cryptology), Machine Learning and Electronics.  
+My interests lie in Pure Mathematics, Cybersecurity (more specifically cryptology), Theoretical Machine Learning and Electronics.  
 
 
 <!--
